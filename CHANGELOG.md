@@ -5,6 +5,11 @@ listed here.
 
 ## Unreleased
 
+**Automated dependency bump.**
+- linux 6.18.67 -> 6.18.68
+- dropbear 2026.94 -> 2026.95
+
+
 - Management VLAN: new odi-only keys `MGMT_VLAN` (a VID, 2 to 4094) and
   `MGMT_VLAN_ADDR` (`a.b.c.d/len`) let the router reach the web UI, ssh and
   the exporter on a VLAN of the host link, tagged, beside the untagged
